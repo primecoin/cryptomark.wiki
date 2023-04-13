@@ -1,1 +1,1 @@
-App will not share data with others.
+Cryptomark will not share data with others.
