@@ -1,0 +1,1 @@
+App will not share data with others.
